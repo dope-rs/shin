@@ -1,4 +1,7 @@
-use dope_manifold::io::{self, layer};
+use dope_manifold::{
+    io::{self, layer},
+    worker,
+};
 use o3::data::bytes;
 use std::{collections, convert, marker, rc};
 
@@ -98,6 +101,10 @@ impl Say {
             }
         }
     }
+}
+
+impl<S> worker::Host for Host<S> {
+    type Log = ();
 }
 
 impl<'d, S: Clone + 'd> layer::Secure<'d, S> for Inner<S> {

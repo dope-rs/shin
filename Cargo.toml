@@ -1,6 +1,6 @@
 [package]
 name = "shin"
-version = "0.19.0"
+version = "0.20.0"
 edition = "2024"
 rust-version = "1.100"
 authors = ["inq <gofiri@gmail.com>"]
@@ -18,16 +18,16 @@ test = false
 [dependencies]
 aws-lc-rs = { version = "1.20.0", default-features = false, features = ["aws-lc-sys"] }
 aws-lc-sys = { version = "0.48.0", default-features = false }
-dope = { path = "../dope/layer0/core", version = "0.83.0" }
-dope-manifold = { path = "../dope/layer1/manifold", version = "0.83.0" }
-dope-sys = { path = "../dope/layer0/sys", version = "0.83.0" }
+dope = { path = "../dope/layer0/core", version = "0.84.0" }
+dope-manifold = { path = "../dope/layer1/manifold", version = "0.84.0" }
+dope-sys = { path = "../dope/layer0/sys", version = "0.84.0" }
 o3 = { path = "../o3", version = "0.70.0" }
 rustls = { version = "0.23.49", default-features = false, features = ["std", "aws_lc_rs"] }
 zeroize = { version = "1.9.2", default-features = false }
 
 [dev-dependencies]
-dope-test = { path = "../dope/layer2/test", version = "0.83.0" }
-dope-tls = { path = "../dope/layer2/tls", version = "0.83.0" }
+dope-test = { path = "../dope/layer2/test", version = "0.84.0" }
+dope-tls = { path = "../dope/layer2/tls", version = "0.84.0" }
 
 [profile.release]
 panic = "abort"

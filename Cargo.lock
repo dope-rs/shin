@@ -53,7 +53,7 @@ dependencies = [
 
 [[package]]
 name = "dope"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "dope-kqueue",
  "dope-sys",
@@ -64,7 +64,7 @@ dependencies = [
 
 [[package]]
 name = "dope-kqueue"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "dope-sys",
  "libc",
@@ -73,7 +73,7 @@ dependencies = [
 
 [[package]]
 name = "dope-manifold"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "dope",
  "dope-sys",
@@ -83,7 +83,7 @@ dependencies = [
 
 [[package]]
 name = "dope-sys"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "libc",
  "o3",
@@ -91,7 +91,7 @@ dependencies = [
 
 [[package]]
 name = "dope-test"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "dope",
  "dope-manifold",
@@ -102,7 +102,7 @@ dependencies = [
 
 [[package]]
 name = "dope-tls"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "aws-lc-rs",
  "aws-lc-sys",
@@ -118,7 +118,7 @@ dependencies = [
 
 [[package]]
 name = "dope-uring"
-version = "0.83.0"
+version = "0.84.0"
 dependencies = [
  "dope-sys",
  "libc",
@@ -255,7 +255,7 @@ dependencies = [
 
 [[package]]
 name = "shin"
-version = "0.19.0"
+version = "0.20.0"
 dependencies = [
  "aws-lc-rs",
  "aws-lc-sys",
