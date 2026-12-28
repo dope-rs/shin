@@ -1,0 +1,27 @@
+[package]
+name = "shin-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+
+[dependencies]
+aws-lc-rs = { version = "1.20.0", default-features = false, features = ["aws-lc-sys"] }
+dope = { path = "../../dope/layer0/core" }
+dope-manifold = { path = "../../dope/layer1/manifold" }
+dope-test = { path = "../../dope/layer2/test" }
+dope-tls = { path = "../../dope/layer2/tls" }
+libfuzzer-sys = "0.4"
+rustls = { version = "0.23.49", default-features = false, features = ["std", "aws_lc_rs"] }
+shin = { path = ".." }
+
+[[bin]]
+name = "peer"
+path = "fuzz_targets/peer.rs"
+test = false
+doc = false
+bench = false
